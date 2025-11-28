@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Parking - Parking Map</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>SmartPark</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="parking.html">Parking</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="layout">
+      <aside class="slot-list" id="slotList">
+      </aside>
+
+      <section class="map-card">
+        <div id="map"></div>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBvgv1AlrWiOWkvIrSbSmHTWQZMHRv1DfQ&callback=initMap"></script>
+</body>
+</html>
